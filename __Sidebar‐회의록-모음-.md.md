@@ -1,5 +1,5 @@
 <details>
-<summary>📝 회의록 모음</summary>
+<summary>📝 회의록 모음 및 진행 상황</summary>
 <div markdown="1">
 
 - [[📅 0411 회의록|📅-0411-회의록]]
